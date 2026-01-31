@@ -1,0 +1,10 @@
+{
+  "popup": {
+    "title": "Note by URL",
+    "openOptions": "設定画面を開く",
+    "placeholder": "備忘を記す…"
+  },
+  "options": {
+    "title": "Note by URL: 設定"
+  }
+}
